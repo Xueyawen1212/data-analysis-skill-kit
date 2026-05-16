@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+nltk
+matplotlib
+joblib
+torch
+transformers
+datasets
+evaluate
